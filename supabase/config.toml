@@ -1,0 +1,4 @@
+project_id = "rokzvvypomnjxnqaozuu"
+
+[functions.scrape-components]
+verify_jwt = false
